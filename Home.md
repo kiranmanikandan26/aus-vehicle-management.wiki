@@ -231,8 +231,11 @@ and how to reproduce the analysis.
 
   <ul>
     <li><b>Kiran Manikandan</b> – Core analysis, scripting, and repository setup</li>
-    <li><b>Venu Pinnapureddy</b> – Data cleaning, debugging, README &amp; Wiki documentation</li>
-  </ul>
+    <li><b>Venu Pinnapureddy</b> – Data cleaning, debugging, documentation (README & Wiki)</li>
+    <li><b>Additional Group Collaborators</b> – Assisted with discussions, idea development,project refinement and participation throughout the project</li>
+    
+</ul>
+
 
 </div>
 
