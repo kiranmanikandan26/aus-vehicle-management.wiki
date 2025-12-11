@@ -29,6 +29,22 @@ and how to reproduce the analysis.
 
 </div>
 
+<h2 style="color:#FF6F61;">🔍 Research Question</h2>
+
+<div style="background:#FFF4F2; border-left:4px solid #FF6F61; padding:14px; border-radius:6px; margin-bottom:10px;">
+
+<p style="font-size:16px; margin:0;">
+<b>Research Question (RQ):</b><br>
+<i>“Is there a correlation between vehicle Kilometres and Price?”</i>
+</p>
+
+<p style="margin-top:10px;">
+This question investigates whether vehicle usage, measured through odometer readings, 
+has a statistically significant relationship with resale value in the Australian automotive market.
+Understanding this relationship helps reveal real pricing trends and buyer behaviour.
+</p>
+
+
 <hr>
 
 <h2 style="color:#FFB200;">📊 2. Dataset Summary</h2>
