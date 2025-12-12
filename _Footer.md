@@ -1,14 +1,16 @@
-
+<hr>
 
 <div style="
-    background:#EAF4FF;
-    border-top:3px solid #4CB9E7;
-    padding:14px;
-    border-radius:6px;
-    text-align:center;
-    font-size:14px;">
+    background: rgba(0,0,0,0.75);
+    color: #fff;
+    padding: 18px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 14px;
+    backdrop-filter: blur(6px);
+    border: 1px solid #444;">
     
-    <p><b>Australian Vehicle Price Analysis Wiki</b></p>
-    <p style="margin:4px;">A collaborative academic project documenting data insights and methodology.</p>
-    <p style="margin:4px;">© 2025 — Student Group Project</p>
+    <p><b>Australian Vehicle Price Analysis — Group Wiki</b></p>
+    <p style="margin:4px;">Data • Visualisation • Statistics • Documentation</p>
+    <p style="margin:4px;">Made with ❤️ using R, tidyverse, and collaborative teamwork</p>
 </div>
