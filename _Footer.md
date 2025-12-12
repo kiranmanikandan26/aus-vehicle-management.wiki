@@ -1,16 +1,17 @@
 <hr>
 
-<div style="
-    background: rgba(0,0,0,0.75);
-    color: #fff;
-    padding: 18px;
-    border-radius: 10px;
-    text-align: center;
-    font-size: 14px;
-    backdrop-filter: blur(6px);
-    border: 1px solid #444;">
-    
-    <p><b>Australian Vehicle Price Analysis — Group Wiki</b></p>
-    <p style="margin:4px;">Data • Visualisation • Statistics • Documentation</p>
-    <p style="margin:4px;">Made with ❤️ using R, tidyverse, and collaborative teamwork</p>
+<div style="text-align:center; margin-top:20px; font-size:14px;">
+    <p style="margin:4px; font-weight:bold; color:#555;">
+        🔽 End of Wiki Page — Australian Vehicle Price Analysis 🔽
+    </p>
+    <span style="
+        display:inline-block;
+        background:#FF6F61;
+        color:white;
+        padding:6px 14px;
+        border-radius:20px;
+        margin-top:5px;">
+        Version 1.0 • 2025
+    </span>
 </div>
+
